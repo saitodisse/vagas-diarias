@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Índice dos relatórios diários de vagas." />
+    <title>Índice — Vagas diárias</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="hero">
+          <p class="kicker">Arquivo diário</p>
+          <h1>Índice das vagas diárias</h1>
+          <p class="muted">
+            Página inicial com os relatórios gerados todo dia em HTML.
+            Cada arquivo segue o formato <strong>YYYY-MM-DD.html</strong>.
+          </p>
+          <ul class="badges" aria-label="Fontes públicas com links para as listas de vagas">
+            <li><a href="https://remoteok.com/remote-dev-jobs" target="_blank" rel="noreferrer" aria-label="Abrir Remote OK">Remote OK</a></li>
+<li><a href="https://weworkremotely.com/categories/remote-programming-jobs.html" target="_blank" rel="noreferrer" aria-label="Abrir We Work Remotely">We Work Remotely</a></li>
+<li><a href="https://remotive.com/remote-jobs/software-dev" target="_blank" rel="noreferrer" aria-label="Abrir Remotive">Remotive</a></li>
+<li><a href="https://news.ycombinator.com/item?id=48357725" target="_blank" rel="noreferrer" aria-label="Abrir Hacker News Who is Hiring">Hacker News Who is Hiring</a></li>
+<li><a href="https://www.ycombinator.com/jobs/" target="_blank" rel="noreferrer" aria-label="Abrir Y Combinator Jobs">Y Combinator Jobs</a></li>
+<li><a href="https://jobspresso.co/jobs/" target="_blank" rel="noreferrer" aria-label="Abrir Jobspresso">Jobspresso</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section grid two">
+        <div class="card">
+          <h2 class="section-title">Último relatório</h2>
+          <div class="summary-cards">
+            <div class="summary-card">
+              <span class="label">Data</span>
+              <strong>2026-06-16</strong>
+            </div>
+            <div class="summary-card">
+              <span class="label">Resumo</span>
+              <strong>28 Apply, 65 Maybe, 72 Ignore</strong>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2 class="section-title">Como usar</h2>
+          <ul class="list">
+            <li>Rode <code>npm run login</code> para salvar a sessão do Chrome.</li>
+            <li>Rode <code>npm run collect</code> para gerar o relatório.</li>
+            <li>Os arquivos ficam salvos localmente nesta pasta.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Arquivos diários</h2>
+        <div id="daily-archive-list" class="archive"></div>
+        <script id="daily-archive-data" type="application/json">[
+  {
+    "date": "2026-06-16",
+    "href": "2026-06-16.html",
+    "label": "2026-06-16 — relatório do dia",
+    "summary": "28 Apply, 65 Maybe, 72 Ignore"
+  },
+  {
+    "date": "2026-06-15",
+    "href": "2026-06-15.html",
+    "label": "2026-06-15 — relatório do dia",
+    "summary": "33 Apply, 56 Maybe, 76 Ignore"
+  },
+  {
+    "date": "2026-06-10",
+    "href": "2026-06-10.html",
+    "label": "2026-06-10 — relatório do dia",
+    "summary": "33 Apply, 64 Maybe, 65 Ignore"
+  },
+  {
+    "date": "2026-06-09",
+    "href": "2026-06-09.html",
+    "label": "2026-06-09 — relatório do dia",
+    "summary": "34 Apply, 56 Maybe, 73 Ignore"
+  },
+  {
+    "date": "2026-06-08",
+    "href": "2026-06-08.html",
+    "label": "2026-06-08 — relatório do dia",
+    "summary": "35 Apply, 60 Maybe, 68 Ignore"
+  },
+  {
+    "date": "2026-06-06",
+    "href": "2026-06-06.html",
+    "label": "2026-06-06 — relatório do dia",
+    "summary": "8 Apply, 20 Maybe, 27 Ignore"
+  }
+]</script>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Vagas diárias</span>
+        <span>Atualizado automaticamente pelo coletor</span>
+      </div>
+    </footer>
+  </body>
+</html>

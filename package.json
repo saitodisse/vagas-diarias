@@ -1,0 +1,18 @@
+{
+  "name": "vagas-diarias-playwright",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Coletor diário de vagas públicas e relatório HTML.",
+  "scripts": {
+    "collect": "node collector.mjs collect",
+    "smoke": "node collector.mjs smoke",
+    "analyze:apply": "node scripts/analyze-apply-jobs.mjs",
+    "analyze:apply:redo": "node scripts/analyze-apply-jobs.mjs --redo"
+  },
+  "dependencies": {
+    "dompurify": "^3.4.8",
+    "marked": "^18.0.5",
+    "playwright": "^1.56.1"
+  }
+}

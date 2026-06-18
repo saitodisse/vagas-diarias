@@ -1,0 +1,6 @@
+node_modules/
+data/sessions/
+data/browser-profiles/
+.env
+.env.*
+.DS_Store

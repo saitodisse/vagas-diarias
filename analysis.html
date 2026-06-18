@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Análise renderizada</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./analysis-bootstrap.js" defer></script>
+  <script src="./node_modules/marked/lib/marked.umd.js" defer></script>
+  <script src="./node_modules/dompurify/dist/purify.min.js" defer></script>
+  <script src="./analysis.js" defer></script>
+</head>
+<body class="analysis-page">
+  <main class="container analysis-shell">
+    <header class="hero analysis-hero">
+      <p class="kicker">Vagas diárias</p>
+      <h1 id="analysis-title">Análise renderizada</h1>
+      <p class="muted" id="analysis-state">Carregando o Markdown da análise.</p>
+      <div class="analysis-toolbar">
+        <a class="pill" href="./index.html">Home</a>
+        <a class="pill" id="analysis-back-link" href="./index.html">Voltar ao índice</a>
+        <a class="pill" id="analysis-file-link" href="#" rel="noreferrer">Abrir arquivo bruto</a>
+      </div>
+      <div class="analysis-meta" id="analysis-meta"></div>
+    </header>
+
+    <section class="card analysis-content-card">
+      <div id="analysis-content" class="markdown-body"></div>
+    </section>
+  </main>
+</body>
+</html>
